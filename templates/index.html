@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TextCloud — Analisador de textos</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/">
+        <span class="brand-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .6-8A6 6 0 0 0 6 8.5 4.8 4.8 0 0 0 7 18Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 13h6M9 15.5h4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span>
+        TextCloud<span class="brand-dot">.</span>
+      </a>
+      <span class="status"><span></span> Python + Docker</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <p class="eyebrow">FERRAMENTA DE ESCRITA</p>
+      <h1>Entenda seu texto<span>.</span></h1>
+      <p class="subtitle">Analise palavras, caracteres, frases e tempo de leitura em segundos. Simples, direto e sem cadastro.</p>
+    </section>
+    <section class="workspace" aria-label="Analisador de textos">
+      <form method="post" class="panel editor">
+        <div class="panel-heading"><h2>Seu texto</h2><span class="muted small">Até 20.000 caracteres</span></div>
+        <label class="sr-only" for="text">Texto para análise</label>
+        <textarea id="text" name="text" rows="8" maxlength="20000" placeholder="Digite ou cole seu texto aqui..." required>{{ text }}</textarea>
+        {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+        <div class="actions">
+          <a class="secondary" href="/">Limpar</a>
+          <button type="submit">Analisar texto <span aria-hidden="true">→</span></button>
+        </div>
+      </form>
+      <section class="panel results" aria-label="Resultados">
+        <div class="panel-heading"><h2>Resultados</h2>{% if result is not none %}<span class="tag">Análise concluída</span>{% endif %}</div>
+        {% if result is none %}<p class="muted helper">Insira um texto para visualizar as estatísticas.</p>{% else %}<p class="muted helper">Estatísticas calculadas pelo servidor.</p>{% endif %}
+        <div class="metrics">
+          <article class="metric"><span>Palavras</span><strong>{{ result.words if result is not none else '—' }}</strong><small>Total identificado</small></article>
+          <article class="metric"><span>Caracteres</span><strong>{{ result.characters if result is not none else '—' }}</strong><small>Incluindo espaços</small></article>
+          <article class="metric"><span>Frases</span><strong>{{ result.sentences if result is not none else '—' }}</strong><small>Contagem aproximada</small></article>
+          <article class="metric"><span>Tempo de leitura</span><strong>{% if result is not none %}{{ result.reading_seconds // 60 }}<em>m</em> {{ result.reading_seconds % 60 }}<em>s</em>{% else %}—{% endif %}</strong><small>Estimativa a 200 palavras/min</small></article>
+        </div>
+      </section>
+    </section>
+    <aside class="privacy"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><p>O texto é enviado ao servidor para análise. A aplicação não possui banco de dados nem grava o conteúdo enviado.</p></aside>
+  </main>
+  <footer class="wrap footer"><span>TextCloud · Projeto acadêmico</span><span>Arquitetura de Computadores II · PUC Goiás</span></footer>
+</body>
+</html>

@@ -1,0 +1,7 @@
+[2026-12-01 13:31:32 -0300] [5] [INFO] Starting gunicorn 23.0.0
+[2026-12-01 13:31:32 -0300] [5] [INFO] Listening at: http://127.0.0.1:8001 (5)
+[2026-12-01 13:31:32 -0300] [5] [INFO] Using worker: sync
+[2026-12-01 13:31:32 -0300] [6] [INFO] Booting worker with pid: 6
+[2026-12-01 13:31:32 -0300] [5] [INFO] Handling signal: term
+[2026-12-01 13:31:32 -0300] [6] [INFO] Worker exiting (pid: 6)
+[2026-12-01 13:31:32 -0300] [5] [INFO] Shutting down: Master

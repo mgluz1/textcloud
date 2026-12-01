@@ -1,0 +1,28 @@
+{
+  "environment": "Dois processos Gunicorn locais. Não comprova execução em Docker ou na nuvem.",
+  "checks": {
+    "health_8001": {
+      "status": 200,
+      "body": {
+        "status": "ok"
+      }
+    },
+    "health_8000": {
+      "status": 200,
+      "body": {
+        "status": "ok"
+      }
+    },
+    "web_to_analyzer": {
+      "status": 200,
+      "words": 4,
+      "characters": 21,
+      "sentences": 2,
+      "reading_seconds": 2
+    },
+    "analyzer_stopped": {
+      "status": 503,
+      "text_preserved": true
+    }
+  }
+}

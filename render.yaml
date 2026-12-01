@@ -1,0 +1,32 @@
+# Dois Web Services gratuitos. Render constrói os Dockerfiles separadamente.
+# Não executa Docker Compose. Free não recebe tráfego pela rede privada.
+services:
+  - type: web
+    name: textcloud-analyzer-mgluz1
+    runtime: docker
+    plan: free
+    region: virginia
+    dockerfilePath: ./Dockerfile.analyzer
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "8001"
+      - key: API_TOKEN
+        generateValue: true
+  - type: web
+    name: textcloud-web-mgluz1
+    runtime: docker
+    plan: free
+    region: virginia
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "8000"
+      - key: ANALYZER_URL
+        sync: false
+      - key: API_TOKEN
+        fromService:
+          type: web
+          name: textcloud-analyzer-mgluz1
+          envVarKey: API_TOKEN

@@ -1,0 +1,43 @@
+name: Verificar TextCloud
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  tests-and-containers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: Construir e iniciar os dois containers
+        run: docker compose up --build -d --wait
+      - name: Testar a comunicação Web e Analyzer
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.parse
+          request = urllib.request.Request('http://localhost:8000/', data=urllib.parse.urlencode({'text': 'Olá, mundo! Tudo bem?'}).encode())
+          with urllib.request.urlopen(request) as response:
+              html = response.read().decode()
+              assert response.status == 200
+              assert all(s in html for s in ['<strong>4</strong>', '<strong>21</strong>', '<strong>2</strong>', '0<em>m</em> 2<em>s</em>'])
+          print('Web recebeu as métricas do Analyzer por HTTP.')
+          PY
+      - name: Registrar evidências
+        if: always()
+        run: |
+          mkdir -p evidence
+          docker compose ps > evidence/containers.txt
+          docker compose logs --no-color > evidence/logs.txt
+          docker image ls > evidence/images.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: textcloud-evidencias-docker
+          path: evidence/
+      - if: always()
+        run: docker compose down

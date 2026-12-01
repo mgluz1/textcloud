@@ -1,0 +1,3 @@
+surpreenda-original.png: print extraído dos slides fornecidos, sem alteração dos resultados.
+Ainda faltam prints reais do build, dos dois containers ativos, dos dois deploys Free e da aplicação pela URL pública.
+Não mostrar tokens nem outros segredos nos prints.
