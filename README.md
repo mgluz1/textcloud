@@ -1,3 +1,5 @@
+![TextCloud — Entenda seu texto.](docs/assets/textcloud-banner.png)
+
 # TextCloud
 
 Analisador de textos. AED N2 de Arquitetura de Computadores II (CMP1059), PUC Goiás. Professor Rovilson Mezencio.
