@@ -1,3 +1,5 @@
-surpreenda-original.png: print extraído dos slides fornecidos, sem alteração dos resultados.
-Ainda faltam prints reais do build, dos dois containers ativos, dos dois deploys Free e da aplicação pela URL pública.
-Não mostrar tokens nem outros segredos nos prints.
+surpreenda-original.png: print original dos slides, sem alteração dos resultados.
+github-actions.jpg: captura real do workflow aprovado que construiu e testou os dois containers.
+Registros reais em ../evidencias-docker/.
+Ainda faltam prints do painel dos dois serviços Free e da aplicação pela URL pública.
+Não mostrar tokens nos prints.

@@ -19,9 +19,9 @@
 
 ## Pendente
 
-- [ ] Publicar e verificar repositório em mgluz1.
-- [ ] Executar docker compose up --build em ambiente Docker.
-- [ ] Confirmar os dois containers e salvar prints reais.
+- [x] Publicar o projeto em https://github.com/mgluz1/textcloud.
+- [x] Construir e iniciar os dois containers com Docker Compose no GitHub Actions.
+- [x] Confirmar os dois containers saudáveis, guardar logs e print do workflow aprovado.
 - [ ] Implantar os dois serviços Free na nuvem.
 - [ ] Registrar URLs, recursos do painel e tamanho das imagens atuais.
 - [ ] Testar análise pela URL pública e de outra rede.

@@ -2,7 +2,7 @@
 
 Professor, segue o trabalho TextCloud da equipe Davi, Miguel, Marcelo, Lucas e Pedro.
 
-Repositório: pendente de publicação real.
+Repositório: https://github.com/mgluz1/textcloud
 
 Aplicação na nuvem: pendente de deploy e teste público.
 

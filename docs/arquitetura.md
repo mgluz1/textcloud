@@ -4,7 +4,7 @@
 
 **Nuvem preparada:** dois Web Services Free no Render, região `virginia`. Cada Dockerfile gera um container independente. Navegador e Web conversam por HTTPS. Web e Analyzer também usam HTTPS pela URL pública do Analyzer, com token entre servidores, porque Free não recebe chamadas pela rede privada. O Render não executa Compose.
 
-**Estado em 01/12/2026:** código e teste HTTP local prontos. Execução em Docker, deploy e URLs reais pendentes. CPU, RAM, arquitetura do processador e tamanhos finais ainda não verificados. Não há VM dedicada escolhida pelo grupo. O serviço gerenciado abstrai a infraestrutura.
+**Estado em 01/12/2026:** código e teste HTTP local prontos. Docker aprovado no GitHub Actions. Deploy e URLs reais pendentes. Web e Analyzer exibiram 200 MB de disk usage e 48,8 MB de content size por imagem. CPU, RAM e arquitetura da hospedagem ainda não verificados. Não há VM dedicada escolhida pelo grupo. O serviço gerenciado abstrai a infraestrutura.
 
 Python/Flask aproveitam a implementação existente. Gunicorn atende requisições. Docker empacota o ambiente. Slim reduz os componentes da base. Dois serviços atendem ao EXTRA-EXTRA e separam interface e cálculo, com latência de rede adicional. Render é a opção gratuita preparada para Docker e HTTPS.
 

@@ -3,7 +3,7 @@
 <rect x="0" y="0" width="1000" height="10" rx="8" fill="#2759de"/>
 <text x="40" y="46" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700" fill="#182a40">TextCloud · Mapa de arquitetura</text>
 <text x="40" y="76" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#182a40">CMP1059 · PUC Goiás · Davi, Miguel, Marcelo, Lucas e Pedro</text>
-<text x="40" y="105" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#9b5b12">Código revisado e HTTP local testado. Docker e nuvem aguardam validação.</text>
+<text x="40" y="105" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#9b5b12">Docker e comunicação aprovados no GitHub Actions. Deploy público pendente.</text>
 <text x="40" y="150" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#2759de">LOCAL · Docker Compose</text>
 <rect x="40" y="170" width="260" height="106" rx="8" fill="#e8effb"/>
 <text x="56" y="198" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182a40">Navegador</text>
@@ -45,7 +45,7 @@
 <text x="40" y="588" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#2759de">ESCOLHAS E RECURSOS</text>
 <text x="40" y="615" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#182a40">Python/Flask: contagens e formulário simples. Docker: ambiente reproduzível. Sem banco.</text>
 <text x="40" y="640" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#182a40">CPU calcula. RAM mantém dados temporários. Rede transporta texto e resultados.</text>
-<text x="40" y="665" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#182a40">Slim: menos componentes na base. Tamanhos novos, CPU/RAM e arquitetura não medidos.</text>
+<text x="40" y="665" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#182a40">Imagens no CI: Web 200 MB e Analyzer 200 MB (disk usage). CPU/RAM não medidos.</text>
 <text x="40" y="690" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#182a40">Free: suspensão após 15 min ociosos, 750 horas/mês compartilhadas. Abrir e testar antes da demo.</text>
-<text x="40" y="729" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#52637b">Estado em 01/12/2026 · URLs e recursos do painel serão incluídos após o deploy real.</text>
+<text x="40" y="729" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#52637b">GitHub: mgluz1/textcloud · URLs públicas e recursos do painel aguardam deploy real.</text>
 </svg>

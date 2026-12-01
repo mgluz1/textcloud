@@ -6,9 +6,11 @@ Analisador de textos. AED N2 de Arquitetura de Computadores II (CMP1059), PUC Go
 
 ## Estado da entrega
 
-Código separado em **Web** e **Analyzer**, com dois Dockerfiles e Docker Compose. **10 testes aprovados** e comunicação HTTP real validada com dois processos Gunicorn. A execução em Docker e o deploy público ainda precisam ser verificados. O ambiente desta revisão bloqueou o daemon Docker.
+Código separado em **Web** e **Analyzer**, com dois Dockerfiles e Docker Compose. **10 testes aprovados** e comunicação HTTP real validada com dois processos Gunicorn. Os dois containers foram construídos e testados com sucesso no GitHub Actions. O deploy público ainda está pendente.
 
-**GitHub:** publicação pendente. **Aplicação pública:** deploy pendente. Não há links públicos verificados nesta versão.
+**GitHub:** https://github.com/mgluz1/textcloud
+
+**Aplicação pública:** deploy pendente. Ainda não há URL de aplicação verificada.
 
 ## O que faz
 
@@ -54,7 +56,7 @@ python tests/check_http.py
 
 O último comando inicia Web e Analyzer em processos separados e verifica a análise e a resposta 503 quando o Analyzer para. As portas 8000 e 8001 precisam estar livres. Não execute junto do Compose. Registro em [docs/verificacao-http.json](docs/verificacao-http.json).
 
-O [workflow do GitHub Actions](.github/workflows/check.yml) prepara uma checagem que constrói e inicia os dois containers, testa a Web e salva os logs. A existência do workflow não comprova sua execução. Confira a aba Actions depois de publicar.
+O [workflow aprovado](https://github.com/mgluz1/textcloud/actions/runs/46694963099) construiu e iniciou os dois containers e confirmou a análise pela Web. As [evidências reais](docs/evidencias-docker/) incluem os dois containers saudáveis, logs HTTP e tamanhos das imagens. O teste de CI encerra os containers e não substitui a hospedagem pública.
 
 ## Hospedagem gratuita no Render
 
@@ -74,7 +76,7 @@ No Compose, Web e Analyzer usam HTTP pela rede dos containers. No **Render Free,
 
 O Free suspende serviços após 15 minutos sem tráfego e a retomada pode levar cerca de um minuto por serviço. Antes da apresentação, abra os dois `/health` e faça uma análise. A Web aguarda até 90 segundos pelo Analyzer e pode pedir nova tentativa. Os dois serviços compartilham **750 horas/mês** do workspace. Isso não garante dois serviços ativos 24h por dia durante todo o mês. Não habilite serviços pagos ou cobranças e acompanhe as cotas.
 
-CPU, RAM, arquitetura do processador e tamanho das imagens finais devem ser registrados a partir do painel e de builds reais. Não foram medidos nesta revisão.
+No build real do GitHub Actions, cada imagem exibiu 200 MB de disk usage e 48,8 MB de content size. Consumo de CPU/RAM, recursos e arquitetura da hospedagem ainda precisam de verificação no painel.
 
 Fontes oficiais consultadas em 01/12/2026: [Docker](https://render.com/docs/docker), [Free](https://render.com/docs/free), [rede](https://render.com/docs/private-network), [Blueprint](https://render.com/docs/blueprint-spec).
 
@@ -92,7 +94,9 @@ CPU executa as contagens. RAM mantém texto e resultado durante a requisição. 
 
 [Print original](docs/prints/surpreenda-original.png) preservado dos slides. [Resultados e limites](docs/surpreenda.md): normal **1,63 GB / 418 MB** e slim **200 MB / 48,8 MB** (disk usage / content size). Cerca de **88% menos disco**. A medição pertence à versão original, não a novos builds dos dois serviços. Não mede RAM ou velocidade.
 
-O teste HTTP desta revisão está em `docs/verificacao-http.json`, com logs em `docs/log-app.txt` e `docs/log-analyzer_api.txt`. Pendentes: prints reais do build, dos dois containers ativos, do painel Free e do site público. Não substituímos evidências ausentes por prints inventados.
+O teste HTTP desta revisão está em `docs/verificacao-http.json`, com logs em `docs/log-app.txt` e `docs/log-analyzer_api.txt`. O [print do teste em Docker](docs/prints/github-actions.jpg) e os [registros dos containers](docs/evidencias-docker/containers.txt) foram coletados. Ainda faltam os prints do painel Free e do site público.
+
+![Teste aprovado no GitHub Actions](docs/prints/github-actions.jpg)
 
 ## Apresentação e entrega
 

@@ -21,4 +21,4 @@ Deixar Dockerfiles, Compose e logs preparados para Pedro mostrar. Ajudar em perg
 
 ## Limite da evidência atual
 
-Nesta revisão, a configuração do Compose foi validada e o HTTP foi testado em dois processos Gunicorn. O daemon Docker foi bloqueado pelo ambiente. Não dizer que dois containers foram executados até obter o teste real ou uma execução aprovada do workflow.
+Os dois containers foram construídos e executados no GitHub Actions. O workflow confirmou ambos saudáveis e a análise Web → Analyzer por HTTP. Os logs e o print estão no repositório. O deploy público ainda precisa ser concluído.
