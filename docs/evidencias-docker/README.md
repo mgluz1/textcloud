@@ -10,3 +10,5 @@ O GitHub Actions construiu as duas imagens, iniciou `docker compose up --build -
 - [Print do resultado no GitHub Actions](../prints/github-actions.jpg).
 
 Esses tamanhos novos são separados do SURPREENDA original, cujos valores foram preservados. CPU e RAM de consumo da aplicação não foram medidos.
+
+![Registro dos dois containers saudáveis, coletado no CI](../prints/containers-ci.jpg)

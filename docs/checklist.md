@@ -21,7 +21,7 @@
 
 - [x] Publicar o projeto em https://github.com/mgluz1/textcloud.
 - [x] Construir e iniciar os dois containers com Docker Compose no GitHub Actions.
-- [x] Confirmar os dois containers saudáveis, guardar logs e print do workflow aprovado.
+- [x] Confirmar os dois containers saudáveis, guardar logs, print do workflow e captura do registro de ambos saudáveis.
 - [ ] Implantar os dois serviços Free na nuvem.
 - [ ] Registrar URLs, recursos do painel e tamanho das imagens atuais.
 - [ ] Testar análise pela URL pública e de outra rede.

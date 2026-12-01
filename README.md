@@ -98,6 +98,8 @@ O teste HTTP desta revisão está em `docs/verificacao-http.json`, com logs em `
 
 ![Teste aprovado no GitHub Actions](docs/prints/github-actions.jpg)
 
+![Registro dos dois containers saudáveis coletado no CI](docs/prints/containers-ci.jpg)
+
 ## Apresentação e entrega
 
 [Cronograma](docs/apresentacao.md), [roteiros individuais](docs/roteiros/), [checklist](docs/checklist.md) e [mensagem para o Teams](docs/entrega-teams.md).
