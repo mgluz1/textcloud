@@ -1,34 +1,20 @@
-# Checklist
+# Checklist do TextCloud
 
-## Concluído
-
-- [x] Ler enunciado, código e slides fornecidos.
-- [x] Preservar HTML/CSS e quatro métricas.
-- [x] Separar Web e Analyzer por HTTP.
-- [x] Criar dois Dockerfiles e Docker Compose.
-- [x] Validar a configuração com Docker Compose v2.40.3 (`config --quiet`).
-- [x] Aprovar 10 testes automatizados.
-- [x] Testar comunicação HTTP real em dois processos Gunicorn.
-- [x] Testar Analyzer indisponível sem perder texto na Web.
-- [x] Preparar dois serviços Free em render.yaml.
-- [x] Atualizar README e explicação arquitetural conforme o código.
-- [x] Preservar resultados e print original do SURPREENDA.
-- [x] Dividir falas entre Davi, Marcelo e Pedro e apoio entre Miguel e Lucas.
-- [x] Preparar mapa de uma página em SVG/PDF e slides revisados em PowerPoint/PDF.
-- [x] Preparar cinco roteiros individuais em Markdown/PDF, com cronograma de ensaio.
-
-## Pendente
-
-- [x] Publicar o projeto em https://github.com/mgluz1/textcloud.
-- [x] Construir e iniciar os dois containers com Docker Compose no GitHub Actions.
-- [x] Confirmar os dois containers saudáveis, guardar logs, print do workflow e captura do registro de ambos saudáveis.
-- [ ] Implantar os dois serviços Free na nuvem.
-- [ ] Registrar URLs, recursos do painel e tamanho das imagens atuais.
-- [ ] Testar análise pela URL pública e de outra rede.
-- [ ] Adicionar prints reais e links ao README, mapa e slides.
-- [ ] Ensaiar e confirmar duração de 10 + 3 minutos.
-- [ ] Confirmar prazo aplicável com o professor.
-- [ ] Receber confirmação de Miguel antes do envio no Teams.
-- [ ] Enviar links no destino exato do Teams após confirmação.
-
-Lucas precisa revisar a configuração, explicar os Dockerfiles e Compose, acompanhar a execução dos containers e confirmar a origem do experimento. A revisão não substitui o domínio do código exigido pelo professor.
+- [x] Código revisado e interface original preservada.
+- [x] Web e Analyzer separados, com dois Dockerfiles e Compose.
+- [x] Dez testes automatizados aprovados.
+- [x] Dois containers construídos e testados no GitHub Actions.
+- [x] Repositório público e banner no README.
+- [x] Dois serviços Docker no plano Free do Render, região Virginia.
+- [x] Dois deploys confirmados como live e endpoints /health com status 200.
+- [x] Análise completa testada por HTTP e no navegador público.
+- [x] Print real da aplicação na nuvem e evidências dos containers.
+- [x] README, mapa e documentação com URLs e hospedagem real.
+- [x] Dados e print originais do SURPREENDA preservados.
+- [x] Apresentação consolidada e falas curtas para Davi, Marcelo e Pedro.
+- [x] Miguel e Lucas definidos no apoio técnico.
+- [x] Dois links e mensagem para o Teams preparados.
+- [ ] Revisão e ensaio pela equipe; teste adicional no celular, se desejado.
+- [ ] Confirmar com o professor o prazo aplicável e observar o limite do enunciado.
+- [ ] Receber confirmação de Miguel e identificar a tarefa do Teams.
+- [ ] Enviar os links no Teams após a confirmação.

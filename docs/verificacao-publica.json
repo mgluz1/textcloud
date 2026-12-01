@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://textcloud-analyzer-mgluz1.onrender.com/health",
+    "status": 200,
+    "body": "{\"status\":\"ok\"}\n",
+    "seconds": 6.25
+  },
+  {
+    "url": "https://textcloud-web-mgluz1.onrender.com/health",
+    "status": 200,
+    "body": "{\"status\":\"ok\"}\n",
+    "seconds": 5.46
+  },
+  {
+    "url": "https://textcloud-web-mgluz1.onrender.com/",
+    "method": "POST",
+    "status": 200,
+    "expected_metrics_found": true
+  }
+]

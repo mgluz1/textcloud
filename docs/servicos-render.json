@@ -1,0 +1,32 @@
+{
+  "verified_at": "2026-12-01",
+  "source_commit": "bf539b1ed20b4d010a7e04787ddc444fb299cbd6",
+  "services": [
+    {
+      "name": "textcloud-analyzer-mgluz1",
+      "id": "srv-dc7gs87lk1mc73evqa9g",
+      "url": "https://textcloud-analyzer-mgluz1.onrender.com",
+      "dashboard_url": "https://dashboard.render.com/web/srv-dc7gs87lk1mc73evqa9g",
+      "plan": "free",
+      "region": "virginia",
+      "runtime": "docker",
+      "dockerfile": "./Dockerfile.analyzer",
+      "health_check": "TCP padrão do Render; /health conferido por HTTP",
+      "deploy_id": "dep-dc7gs8vlk1mc73evqcj0",
+      "verified_status": "live"
+    },
+    {
+      "name": "textcloud-web-mgluz1",
+      "id": "srv-dc7gsdq9lscs73akas10",
+      "url": "https://textcloud-web-mgluz1.onrender.com",
+      "dashboard_url": "https://dashboard.render.com/web/srv-dc7gsdq9lscs73akas10",
+      "plan": "free",
+      "region": "virginia",
+      "runtime": "docker",
+      "dockerfile": "./Dockerfile",
+      "health_check": "TCP padrão do Render; /health conferido por HTTP",
+      "deploy_id": "dep-dc7gse29lscs73akat8g",
+      "verified_status": "live"
+    }
+  ]
+}

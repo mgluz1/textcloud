@@ -1,5 +1,5 @@
-surpreenda-original.png: print original dos slides, sem alteração dos resultados.
-github-actions.jpg: captura real do workflow aprovado que construiu e testou os dois containers.
-Registros reais em ../evidencias-docker/.
-Ainda faltam prints do painel dos dois serviços Free e da aplicação pela URL pública.
-Não mostrar tokens nos prints.
+site-publico.jpg: captura real do TextCloud no Render, análise conferida em 01/12/2026.
+github-actions.jpg: workflow aprovado.
+containers-ci.jpg: registro real dos containers saudáveis coletado no CI.
+surpreenda-original.png: print do experimento original preservado.
+Nenhum print contém o token entre os servidores.

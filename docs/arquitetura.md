@@ -1,11 +1,28 @@
 # Arquitetura do TextCloud
 
-**Local:** navegador acessa `localhost:8000`. A Web envia `POST /analyze` com JSON para `http://analyzer:8001`. O Analyzer devolve métricas JSON e a Web renderiza HTML. Cada serviço tem Dockerfile. Compose cria a rede e aguarda o healthcheck. A porta 8001 não é publicada no host. Não há banco nem volumes persistentes.
+## Local com Compose
 
-**Nuvem preparada:** dois Web Services Free no Render, região `virginia`. Cada Dockerfile gera um container independente. Navegador e Web conversam por HTTPS. Web e Analyzer também usam HTTPS pela URL pública do Analyzer, com token entre servidores, porque Free não recebe chamadas pela rede privada. O Render não executa Compose.
+O navegador acessa `http://localhost:8000`. A Web envia `POST /analyze` com o texto em JSON para `http://analyzer:8001`. O Analyzer calcula as quatro métricas e responde em JSON. A Web renderiza o resultado em HTML.
 
-**Estado em 01/12/2026:** código e teste HTTP local prontos. Docker aprovado no GitHub Actions. Deploy e URLs reais pendentes. Web e Analyzer exibiram 200 MB de disk usage e 48,8 MB de content size por imagem. CPU, RAM e arquitetura da hospedagem ainda não verificados. Não há VM dedicada escolhida pelo grupo. O serviço gerenciado abstrai a infraestrutura.
+Cada serviço tem Dockerfile. O Compose cria a rede e aguarda o healthcheck do Analyzer antes de iniciar a Web. A porta 8001 não é publicada no computador. Não há banco de dados nem volumes persistentes.
 
-Python/Flask aproveitam a implementação existente. Gunicorn atende requisições. Docker empacota o ambiente. Slim reduz os componentes da base. Dois serviços atendem ao EXTRA-EXTRA e separam interface e cálculo, com latência de rede adicional. Render é a opção gratuita preparada para Docker e HTTPS.
+## Nuvem implantada
 
-CPU calcula, RAM mantém os dados temporariamente e rede transporta texto e métricas. Containers compartilham o kernel do host e não são duas máquinas virtuais. Para 100 usuários, primeiro medir carga e gargalos. O plano Free não oferece escala horizontal de instâncias.
+Dois Web Services Docker no plano **Free** do Render, região **Virginia**:
+
+- Web: https://textcloud-web-mgluz1.onrender.com
+- Analyzer: https://textcloud-analyzer-mgluz1.onrender.com
+
+O navegador acessa a Web por HTTPS. A Web chama a URL HTTPS pública do Analyzer, com um token configurado apenas nos servidores. O Free não permite receber chamadas pela rede privada. Render constrói os dois Dockerfiles separadamente e não executa Docker Compose.
+
+Ambos os deploys foram confirmados como `live` em 01/12/2026. Os dois `/health` responderam com status 200 e a análise pública funcionou por HTTP e no navegador.
+
+## Escolhas
+
+Python e Flask atendem às contagens e ao formulário com pouco código. Gunicorn serve as aplicações. Docker empacota as dependências. A separação em Web e Analyzer atende ao EXTRA-EXTRA e divide interface e cálculo, acrescentando uma chamada de rede. Render Free oferece a execução dos containers e o HTTPS sem contratar um plano pago.
+
+Cada serviço usa o plano Free, documentado com **0,1 CPU e 512 MB de RAM**. O grupo não escolheu uma CPU física específica. Não medimos consumo de CPU/RAM nem desempenho com 100 usuários. No build do GitHub Actions, cada imagem exibiu 200 MB de disk usage e 48,8 MB de content size. O experimento SURPREENDA mantém seus resultados originais separadamente.
+
+CPU calcula. RAM mantém os dados temporários. Rede transporta texto e métricas. Containers compartilham o kernel do host e não equivalem a duas máquinas virtuais.
+
+[Mapa SVG](arquitetura.svg) · [Mapa PDF](arquitetura.pdf) · [Evidências da nuvem](hospedagem.md)

@@ -3,7 +3,7 @@
 <rect x="0" y="0" width="1000" height="10" rx="8" fill="#2759de"/>
 <text x="40" y="46" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700" fill="#182a40">TextCloud · Mapa de arquitetura</text>
 <text x="40" y="76" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#182a40">CMP1059 · PUC Goiás · Davi, Miguel, Marcelo, Lucas e Pedro</text>
-<text x="40" y="105" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#9b5b12">Docker e comunicação aprovados no GitHub Actions. Deploy público pendente.</text>
+<text x="40" y="105" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#16845a">Docker testado e aplicação publicada no Render. Análise pública verificada.</text>
 <text x="40" y="150" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#2759de">LOCAL · Docker Compose</text>
 <rect x="40" y="170" width="260" height="106" rx="8" fill="#e8effb"/>
 <text x="56" y="198" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182a40">Navegador</text>
@@ -23,15 +23,15 @@
 <text x="632" y="203" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#182a40">JSON</text>
 <text x="40" y="302" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#182a40">Web chama http://analyzer:8001/analyze. A API devolve métricas e a Web renderiza HTML.</text>
 <text x="40" y="325" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#182a40">Compose cria a rede, aguarda o healthcheck e publica só a porta 8000 no computador.</text>
-<text x="40" y="367" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#2759de">NUVEM PREPARADA · dois Web Services Free no Render</text>
+<text x="40" y="367" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#2759de">NUVEM · dois Web Services Free no Render</text>
 <rect x="40" y="388" width="260" height="106" rx="8" fill="#e8effb"/>
 <text x="56" y="416" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182a40">Navegador</text>
 <text x="56" y="444" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#182a40">URL pública da Web</text>
 <text x="56" y="464" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#182a40">HTTPS gerenciado</text>
 <rect x="370" y="388" width="260" height="106" rx="8" fill="#e8effb"/>
 <text x="386" y="416" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182a40">Web · Dockerfile</text>
-<text x="386" y="444" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#182a40">Região preparada: Virginia</text>
-<text x="386" y="464" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#182a40">ANALYZER_URL = URL real da API</text>
+<text x="386" y="444" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#182a40">Região: Virginia</text>
+<text x="386" y="464" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#182a40">ANALYZER_URL = HTTPS da API</text>
 <rect x="700" y="388" width="260" height="106" rx="8" fill="#e8effb"/>
 <text x="716" y="416" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#182a40">Analyzer</text>
 <text x="716" y="444" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#182a40">Dockerfile.analyzer · porta 8001</text>
@@ -40,12 +40,12 @@
 <text x="303" y="420" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#182a40">HTTPS</text>
 <path d="M630 439 H700 l-7 -5 m7 5 l-7 5" stroke="#2759de" stroke-width="2" fill="none"/>
 <text x="633" y="420" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#182a40">HTTPS</text>
-<text x="40" y="520" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#182a40">Render constrói cada Dockerfile separadamente. Não executa Docker Compose.</text>
-<text x="40" y="544" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#182a40">No Free, a API recebe chamadas pela URL pública HTTPS. Não usa a rede privada.</text>
+<text x="40" y="520" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#182a40">Web: https://textcloud-web-mgluz1.onrender.com</text>
+<text x="40" y="544" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#182a40">Analyzer: https://textcloud-analyzer-mgluz1.onrender.com</text>
 <text x="40" y="588" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#2759de">ESCOLHAS E RECURSOS</text>
 <text x="40" y="615" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#182a40">Python/Flask: contagens e formulário simples. Docker: ambiente reproduzível. Sem banco.</text>
 <text x="40" y="640" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#182a40">CPU calcula. RAM mantém dados temporários. Rede transporta texto e resultados.</text>
 <text x="40" y="665" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#182a40">Imagens no CI: Web 200 MB e Analyzer 200 MB (disk usage). CPU/RAM não medidos.</text>
-<text x="40" y="690" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#182a40">Free: suspensão após 15 min ociosos, 750 horas/mês compartilhadas. Abrir e testar antes da demo.</text>
-<text x="40" y="729" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#52637b">GitHub: mgluz1/textcloud · URLs públicas e recursos do painel aguardam deploy real.</text>
+<text x="40" y="690" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#182a40">Free por serviço: 0,1 CPU e 512 MB. Suspensão após 15 min. Cota de 750 h/mês compartilhada.</text>
+<text x="40" y="729" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#52637b">GitHub: mgluz1/textcloud · Render executa cada Dockerfile. Web chama a API por HTTPS + token.</text>
 </svg>
